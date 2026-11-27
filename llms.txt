@@ -20,18 +20,18 @@
 
 ## Important pages
 
-- Home: https://apnaschoolbyashishbhaiya.in/
-- All PDF notes: https://apnaschoolbyashishbhaiya.in/#/pdfs
-- Today's Material (Aaj Padhaya Gaya Notes): https://apnaschoolbyashishbhaiya.in/#/today
-- Class 11 Maths notes: https://apnaschoolbyashishbhaiya.in/#/class/11
-- Class 12 Maths notes: https://apnaschoolbyashishbhaiya.in/#/class/12
-- Subjects: https://apnaschoolbyashishbhaiya.in/#/subjects
-- Videos: https://apnaschoolbyashishbhaiya.in/#/videos
-- About Ashish Bhaiya: https://apnaschoolbyashishbhaiya.in/#/about
-- Contact: https://apnaschoolbyashishbhaiya.in/#/contact
-- Privacy Policy: https://apnaschoolbyashishbhaiya.in/#/privacy
-- Terms & Conditions: https://apnaschoolbyashishbhaiya.in/#/terms
-- Disclaimer: https://apnaschoolbyashishbhaiya.in/#/disclaimer
+- Home: https://apnaschoolbyashishbhaiya.vercel.app/
+- All PDF notes: https://apnaschoolbyashishbhaiya.vercel.app/#/pdfs
+- Today's Material (Aaj Padhaya Gaya Notes): https://apnaschoolbyashishbhaiya.vercel.app/#/today
+- Class 11 Maths notes: https://apnaschoolbyashishbhaiya.vercel.app/#/class/11
+- Class 12 Maths notes: https://apnaschoolbyashishbhaiya.vercel.app/#/class/12
+- Subjects: https://apnaschoolbyashishbhaiya.vercel.app/#/subjects
+- Videos: https://apnaschoolbyashishbhaiya.vercel.app/#/videos
+- About Ashish Bhaiya: https://apnaschoolbyashishbhaiya.vercel.app/#/about
+- Contact: https://apnaschoolbyashishbhaiya.vercel.app/#/contact
+- Privacy Policy: https://apnaschoolbyashishbhaiya.vercel.app/#/privacy
+- Terms & Conditions: https://apnaschoolbyashishbhaiya.vercel.app/#/terms
+- Disclaimer: https://apnaschoolbyashishbhaiya.vercel.app/#/disclaimer
 
 ## For the admin (Ashish Bhaiya)
 

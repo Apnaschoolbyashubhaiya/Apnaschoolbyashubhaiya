@@ -4,4 +4,4 @@ User-agent: *
 Allow: /
 Disallow: /#/admin
 
-Sitemap: https://apnaschoolbyashishbhaiya.in/sitemap.xml
+Sitemap: https://apnaschoolbyashishbhaiya.vercel.app/sitemap.xml

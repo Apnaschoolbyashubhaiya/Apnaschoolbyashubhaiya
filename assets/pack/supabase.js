@@ -11,8 +11,8 @@
 
 import { createClient } from '@supabase/supabase-js';
 
-const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL;
-const supabaseAnonKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
+const supabaseUrl = https://rjjkojekkepyscknagvb.supabase.co;
+const supabaseAnonKey = sb_publishable_KLIiDEX04UcrjuCSvdg5hg_vsIidVdi;
 
 // Keys mili hain ya nahi — Admin > Settings me yahi status dikhta hai.
 export const isSupabaseConnected = Boolean(supabaseUrl && supabaseAnonKey);
