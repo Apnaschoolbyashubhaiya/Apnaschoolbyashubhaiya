@@ -1,0 +1,7 @@
+# Apna School by Ashish Bhaiya — robots.txt
+# Maths-only site: Class 11 & 12 Science stream, Maths PDF notes (free, one-click download).
+User-agent: *
+Allow: /
+Disallow: /#/admin
+
+Sitemap: https://apnaschoolbyashishbhaiya.in/sitemap.xml

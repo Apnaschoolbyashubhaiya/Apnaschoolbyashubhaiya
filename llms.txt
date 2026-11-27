@@ -1,0 +1,46 @@
+# Apna School by Ashish Bhaiya
+
+> Free Maths PDF notes for Class 11 & 12 Science stream students — one-click download, no login, no signup, no payment. Notes for every lecture Ashish Bhaiya teaches on his YouTube channel.
+
+- Teacher: Ashish Bhaiya
+- YouTube channel: Apna School — https://www.youtube.com/channel/UCWXPYeYUFm5UJ0ZNVw269Sg
+- Subjects: Maths only
+- Classes: Class 11 and Class 12 (Science stream)
+- Boards / exams covered: CBSE, JAC, JEE, NDA Maths — Differential Equations, Integrals, Conic Sections, Straight Line, Matrices, Determinants, Probability, 3-D Geometry, Vector Algebra
+- Website: https://apnaschoolbyashishbhaiya.in/
+
+## What students can do here
+
+- Search any PDF by chapter, topic or keyword and download it in one click, or preview it online first.
+- Browse notes class-wise (Class 11 / Class 12) and by Maths chapter/topic.
+- See today's taught material in the 'Aaj Padhaya Gaya Notes — Today's Material' section (home page and /#/today) — the Maths notes for the class taught today, downloadable in one click.
+- Watch the latest YouTube videos from the Apna School channel, with a Download Notes PDF button under videos that have notes.
+- Save/bookmark PDFs, share them on WhatsApp/Telegram, and get notifications (bell icon) when a new PDF or video is posted.
+- Use dark mode and install the site like an app on mobile (PWA).
+
+## Important pages
+
+- Home: https://apnaschoolbyashishbhaiya.in/
+- All PDF notes: https://apnaschoolbyashishbhaiya.in/#/pdfs
+- Today's Material (Aaj Padhaya Gaya Notes): https://apnaschoolbyashishbhaiya.in/#/today
+- Class 11 Maths notes: https://apnaschoolbyashishbhaiya.in/#/class/11
+- Class 12 Maths notes: https://apnaschoolbyashishbhaiya.in/#/class/12
+- Subjects: https://apnaschoolbyashishbhaiya.in/#/subjects
+- Videos: https://apnaschoolbyashishbhaiya.in/#/videos
+- About Ashish Bhaiya: https://apnaschoolbyashishbhaiya.in/#/about
+- Contact: https://apnaschoolbyashishbhaiya.in/#/contact
+- Privacy Policy: https://apnaschoolbyashishbhaiya.in/#/privacy
+- Terms & Conditions: https://apnaschoolbyashishbhaiya.in/#/terms
+- Disclaimer: https://apnaschoolbyashishbhaiya.in/#/disclaimer
+
+## For the admin (Ashish Bhaiya)
+
+- Admin panel is hidden from public users — open it only via the direct #/admin link. First time, the admin sets his own email and password; there is no public signup.
+- Admin can upload PDFs (title, class, subject, chapter, topic, description, optional YouTube link and cover), edit/delete PDFs, add classes/subjects/chapters/topics, post notifications, change the logo and YouTube link, and see the most-downloaded PDFs.
+- The Supabase setup pack (schema.sql, supabase.js, .env.example, Hinglish guides) is in assets/pack/ and downloadable from Admin > Settings/SEO. Admin uploads are saved permanently only once the admin's own Supabase keys are connected; before that they are saved in the same browser only.
+- Full self-setup guide (GitHub + Vercel + Supabase, step by step, in Hinglish): README.md in this pack, and assets/pack/README-SETUP.md.
+
+## Note
+
+- The PDF catalogue starts empty on purpose — no fake notes. The admin uploads real Maths PDFs for Class 11 & 12.
+- Copyright: © 2026 Apna School by Ashish Bhaiya. All Rights Reserved.
