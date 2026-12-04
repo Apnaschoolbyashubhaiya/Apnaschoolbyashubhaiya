@@ -1,6 +1,6 @@
-# Supabase Setup Guide — Apna School by Ashish Bhaiya
+# Supabase Setup Guide — Apna School by Ashu Bhaiya
 
-Namaste Ashish Bhaiya! 🙏
+Namaste Ashu Bhaiya! 🙏
 Ye guide bilkul simple bhasha me hai. Ek-ek step follow karo, website ka database taiyaar ho jayega. **Scope: Sirf Maths, sirf Class 11 aur 12 (Science stream)** — isiliye schema.sql me classes sirf 11 aur 12 hain aur subject sirf Maths hai.
 
 **Sabse zaroori baat:** Har account aur har key **aapki apni** hogi. Apna khud ka Supabase account banao, apni khud ki keys use karo. Koi aur aapke liye account nahi banayega, aur koi ready-made key kahin nahi milegi — apni key hi asli key hai.
@@ -25,6 +25,10 @@ Supabase kya hai? Ye ek free online "almari" (database + storage) hai jahan webs
 4. **Run** dabao.
 5. "Success" aaya matlab saari tables ban gayi — pdfs, notifications, classes, subjects, chapters, topics, site_settings, contact_messages.
 
+> **Agar ye error aaye — `ERROR: 42P10: there is no unique or exclusion constraint matching the ON CONFLICT specification`:** iska matlab tables pehle se bani hui hain bina unique constraint ke (jaise Table Editor se manual bani hon). Ghabrao mat, tables delete karne ki zaroorat **nahi** hai — ye FIXED `schema.sql` usi haalat me bhi chalega, kyunki isme `ON CONFLICT` ki jagah safe inserts hain. Bas isi file ko dobara Run karo.
+>
+> **Agar ye error aaye — `ERROR: 42703: column "id" referenced in foreign key constraint does not exist`:** iska matlab us project me `chapters` table pehle se bani hai, lekin usme `id` column hi nahi hai (manual bani ya kisi aur app ki table). Sirf code run karke test karna ho to **naye khaali project** me run karo — wahan Success aayega. Usi dusre project me chalana ho to isi FIXED `schema.sql` (v4) ko dobara Run karo — ye missing columns khud jod dega, purana data bhi nahi mitega. Lekin agar us dusre project me kisi aur website ki tables hain, to behtar hai usi me ye schema mat chalao, naya khaali project banao.
+
 ## Step 3: Storage buckets banao (PDF aur images ke liye)
 `schema.sql` buckets khud bana deta hai. Phir bhi check kar lo:
 1. Left menu me **Storage** kholo.
@@ -45,25 +49,27 @@ Supabase kya hai? Ye ek free online "almari" (database + storage) hai jahan webs
    - **anon public key** — lambi si key (`eyJ...` se shuru hoti hai)
 3. Dono ko copy karke rakh lo. **Ye tumhari apni keys hain — kisi ke saath share mat karo.**
 
-## Step 6: Keys Vercel me dalo
-1. Apne **Vercel** account me apna project kholo (project banana README-SETUP.md me hai).
-2. **Settings** > **Environment Variables** kholo.
-3. Do variables add karo:
-   - Name: `NEXT_PUBLIC_SUPABASE_URL` — Value: Step 5 wala Project URL
-   - Name: `NEXT_PUBLIC_SUPABASE_ANON_KEY` — Value: Step 5 wali anon key
-4. **Save** karo.
+## Step 6: Keys config file me dalo (Vercel env vars NAHI — FIX 27 Nov 2026)
+> **Purani galti:** pehle guide Vercel > Environment Variables me `NEXT_PUBLIC_...` dalne ko kehti thi. Ye static site hai (Vercel Preset: Other, koi build nahi) — env vars yahan kaam hi nahi karte, isliye site hamesha "Supabase connected nahi hai" dikhati thi.
+>
+> **Sahi tareeka:** `assets/pack/supabase-config.js` file kholo aur Step 5 wali values paste karo:
+> - `window.SUPABASE_URL = "https://xxxxx.supabase.co";`
+> - `window.SUPABASE_ANON_KEY = "eyJ...";`
+> `service_role` wali secret key **kabhi** yahan mat dalo — sirf anon key.
 
-## Step 7: Redeploy karo
-1. Vercel me **Deployments** tab kholo.
-2. Sabse upar wale deployment ke **⋯** menu se **Redeploy** dabao.
-3. 1–2 minute me site dobara live ho jayegi — ab Admin se upload kiya gaya har PDF Supabase me hamesha ke liye save hoga, aur har student ko dikhega.
+## Step 7: GitHub par upload karo — Vercel khud redeploy kar dega
+1. Badli hui files (`index.html` + poora `assets` folder, khaas taur par `assets/pack/supabase-config.js`) ko apne GitHub repository me upload karo.
+2. Vercel site ko khud-ba-khud dobara live kar dega (1–2 minute).
+3. Ab Admin se upload kiya gaya har PDF Supabase me hamesha ke liye save hoga, aur har student ko dikhega.
+
+> **SQL dobara run karna ho to:** FIXED `schema.sql` dobara bhi chalega. Purane schema se ye error aata tha — `policy "public read classes" for table "classes" already exists` — kyunki `CREATE POLICY` me `IF NOT EXISTS` nahi hota. Fixed file me har policy se pehle `DROP POLICY IF EXISTS` hai, isliye Run dobara dabane par bhi Success aayega.
 
 ---
 
 ## Kaise pata chalega sab sahi hua?
 - Website ke Admin Panel > Settings me status dekho.
-- Agar keys sahi lagi hain to "Supabase connected" dikhega.
-- Agar "Supabase connected nahi hai" dikhe, to iska matlab keys abhi nahi lagi ya galat lagi hain — Step 5–7 dobara check karo. Tab tak website local test mode me chalti hai, jo sirf testing ke liye hai, asli live data ke liye nahi.
+- Agar keys sahi lagi hain to "Supabase connected hai ✓" dikhega.
+- Agar "Supabase connected nahi hai" dikhe, to iska matlab `supabase-config.js` me keys abhi nahi lagi ya galat lagi hain — Step 5–7 dobara check karo. Vercel Environment Variables check karne se kuch nahi hoga. Tab tak website local test mode me chalti hai, jo sirf testing ke liye hai, asli live data ke liye nahi.
 
 ## Dhyaan rahe
 - `service_role` wali secret key **kabhi** website me mat dalna. Sirf **anon public key** use hoti hai.
