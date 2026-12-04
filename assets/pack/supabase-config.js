@@ -12,5 +12,5 @@
 // site ko khud redeploy kar dega. Vercel Environment Variables ki
 // is static site ke liye zaroorat NAHI hai.
 // ============================================================
-window.SUPABASE_URL = "https://YOUR-PROJECT-REF.supabase.co";
-window.SUPABASE_ANON_KEY = "YOUR-ANON-KEY-HERE";
+window.SUPABASE_URL = "https://rjjkojekkepyscknagvb.supabase.co";
+window.SUPABASE_ANON_KEY = "sb_publishable_KLIiDEX04UcrjuCSvdg5hg_vsIidVdi";
