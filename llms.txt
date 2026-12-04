@@ -1,13 +1,16 @@
-# Apna School by Ashish Bhaiya
+# Apna School by Ashu Bhaiya
 
-> Free Maths PDF notes for Class 11 & 12 Science stream students — one-click download, no login, no signup, no payment. Notes for every lecture Ashish Bhaiya teaches on his YouTube channel.
+> Free Maths PDF notes for Class 11 & 12 Science stream students — one-click download, no login, no signup, no payment. Notes for every lecture Ashu Bhaiya teaches on his YouTube channel.
 
-- Teacher: Ashish Bhaiya
+- Teacher: Ashu Bhaiya
 - YouTube channel: Apna School — https://www.youtube.com/channel/UCWXPYeYUFm5UJ0ZNVw269Sg
+- Instagram: https://www.instagram.com/ashubhaiyamaths
+- Facebook: https://www.facebook.com/share/1AGcbLFLZr/?mibextid=qi2Omg
+- WhatsApp Group: https://chat.whatsapp.com/E3v6XXmKSYAHiT66uoAM19
 - Subjects: Maths only
 - Classes: Class 11 and Class 12 (Science stream)
 - Boards / exams covered: CBSE, JAC, JEE, NDA Maths — Differential Equations, Integrals, Conic Sections, Straight Line, Matrices, Determinants, Probability, 3-D Geometry, Vector Algebra
-- Website: https://apnaschoolbyashishbhaiya.in/
+- Website: https://apnaschoolbyashubhaiya.vercel.app/
 
 ## What students can do here
 
@@ -20,20 +23,20 @@
 
 ## Important pages
 
-- Home: https://apnaschoolbyashishbhaiya.vercel.app/
-- All PDF notes: https://apnaschoolbyashishbhaiya.vercel.app/#/pdfs
-- Today's Material (Aaj Padhaya Gaya Notes): https://apnaschoolbyashishbhaiya.vercel.app/#/today
-- Class 11 Maths notes: https://apnaschoolbyashishbhaiya.vercel.app/#/class/11
-- Class 12 Maths notes: https://apnaschoolbyashishbhaiya.vercel.app/#/class/12
-- Subjects: https://apnaschoolbyashishbhaiya.vercel.app/#/subjects
-- Videos: https://apnaschoolbyashishbhaiya.vercel.app/#/videos
-- About Ashish Bhaiya: https://apnaschoolbyashishbhaiya.vercel.app/#/about
-- Contact: https://apnaschoolbyashishbhaiya.vercel.app/#/contact
-- Privacy Policy: https://apnaschoolbyashishbhaiya.vercel.app/#/privacy
-- Terms & Conditions: https://apnaschoolbyashishbhaiya.vercel.app/#/terms
-- Disclaimer: https://apnaschoolbyashishbhaiya.vercel.app/#/disclaimer
+- Home: https://apnaschoolbyashubhaiya.vercel.app/
+- All PDF notes: https://apnaschoolbyashubhaiya.vercel.app/#/pdfs
+- Today's Material (Aaj Padhaya Gaya Notes): https://apnaschoolbyashubhaiya.vercel.app/#/today
+- Class 11 Maths notes: https://apnaschoolbyashubhaiya.vercel.app/#/class/11
+- Class 12 Maths notes: https://apnaschoolbyashubhaiya.vercel.app/#/class/12
+- Subjects: https://apnaschoolbyashubhaiya.vercel.app/#/subjects
+- Videos: https://apnaschoolbyashubhaiya.vercel.app/#/videos
+- About Ashu Bhaiya: https://apnaschoolbyashubhaiya.vercel.app/#/about
+- Contact: https://apnaschoolbyashubhaiya.vercel.app/#/contact
+- Privacy Policy: https://apnaschoolbyashubhaiya.vercel.app/#/privacy
+- Terms & Conditions: https://apnaschoolbyashubhaiya.vercel.app/#/terms
+- Disclaimer: https://apnaschoolbyashubhaiya.vercel.app/#/disclaimer
 
-## For the admin (Ashish Bhaiya)
+## For the admin (Ashu Bhaiya)
 
 - Admin panel is hidden from public users — open it only via the direct #/admin link. First time, the admin sets his own email and password; there is no public signup.
 - Admin can upload PDFs (title, class, subject, chapter, topic, description, optional YouTube link and cover), edit/delete PDFs, add classes/subjects/chapters/topics, post notifications, change the logo and YouTube link, and see the most-downloaded PDFs.
@@ -43,4 +46,4 @@
 ## Note
 
 - The PDF catalogue starts empty on purpose — no fake notes. The admin uploads real Maths PDFs for Class 11 & 12.
-- Copyright: © 2026 Apna School by Ashish Bhaiya. All Rights Reserved.
+- Copyright: © 2026 Apna School by Ashu Bhaiya. All Rights Reserved.

@@ -1,7 +1,7 @@
 # Apna School Website — Poori Setup Guide (Step by Step)
 
-Namaste Ashish Bhaiya! 🙏
-Aapki website **"Apna School by Ashish Bhaiya"** taiyaar hai. **Scope: Sirf Maths, sirf Class 11 aur 12 (Science stream)** — Ashish Bhaiya sirf Maths padhate hain, sirf inhi do classes ke Science stream students ko. Is guide ko ek-ek step follow karo, website aapke apne accounts par live ho jayegi. Coding ki bilkul zaroorat nahi hai — bas copy-paste aur click-click hai.
+Namaste Ashu Bhaiya! 🙏
+Aapki website **"Apna School by Ashu Bhaiya"** taiyaar hai. **Scope: Sirf Maths, sirf Class 11 aur 12 (Science stream)** — Ashu Bhaiya sirf Maths padhate hain, sirf inhi do classes ke Science stream students ko. Is guide ko ek-ek step follow karo, website aapke apne accounts par live ho jayegi. Coding ki bilkul zaroorat nahi hai — bas copy-paste aur click-click hai.
 
 ## Sabse pehle ye samajh lo
 - Har account **aapka apna** hoga — GitHub bhi aapka, Vercel bhi aapka, Supabase bhi aapka.
@@ -44,7 +44,7 @@ Vercel website ko internet par live karta hai — taaki students link khol sakei
    - **Framework Preset:** `Other`
    - **Build Command:** khaali chhodo
    - **Output Directory:** khaali chhodo
-6. **Deploy** dabao. 1–2 minute me tumhari website live ho jayegi aur ek link milega (jaise `apna-school.vercel.app`).
+6. **Deploy** dabao. 1–2 minute me tumhari website live ho jayegi — tumhara link ye hai: `https://apnaschoolbyashubhaiya.vercel.app/`.
 7. Wahi link apne YouTube videos ke description me aur students ke saath share karo. 🎉
 
 > Jab bhi GitHub par file badloge, Vercel site ko khud-ba-khud dobara live kar dega.
@@ -58,14 +58,14 @@ Iske liye is pack ki dusri guide kholo — **`README-SUPABASE.md`** — usme 7 a
 3. Storage me `pdfs` aur `images` buckets Public banao.
 4. Authentication me **apna admin user** banao — apna email + apna password.
 5. Project Settings > API se **apni** URL aur anon key copy karo.
-6. Vercel > Settings > Environment Variables me dono keys dalo.
-7. Vercel me **Redeploy** karo.
+6. `assets/pack/supabase-config.js` me dono keys dalo (Step 5 wali URL + anon key).
+7. Files ko GitHub par upload karo — Vercel khud redeploy kar dega. (Vercel Environment Variables ki zaroorat nahi — ye static site hai, wahan keys kaam nahi karti.)
 
 Bas! Ab Admin Panel se upload kiya gaya har PDF hamesha ke liye save hoga.
 
 ## STEP 4 — Admin Panel kaise kholein?
 - Website par kahin bhi Admin ka button ya link **nahi** dikhta (students ko dikhna bhi nahi chahiye).
-- Browser me apni site ke aage `/admin` jodo — jaise: `apna-school.vercel.app/admin`
+- Browser me ye link kholo: `https://apnaschoolbyashubhaiya.vercel.app/#/admin`
   (Is preview wali copy me hash wala rasta hai: site ke link ke aakhir me `#/admin` lagao.)
 - Pehli baar apna admin email/password set karo — wahi aage login ke liye chalega.
 - Admin Panel se tum ye sab kar sakte ho:
@@ -103,7 +103,7 @@ Supabase/Vercel/GitHub — har jagah "Forgot password" se apne email se reset ka
 **Q. Logo badalna hai?**
 Admin Panel > Settings > Website Logo — naya logo upload karo, ya "Default logo wapas lagao" dabao.
 
-All the best, Ashish Bhaiya! Padhai sabke liye aasan bane — yahi Apna School ka mission hai. 📚
+All the best, Ashu Bhaiya! Padhai sabke liye aasan bane — yahi Apna School ka mission hai. 📚
 
 ## Naya Section — Aaj Padhaya Gaya Notes (Today's Material)
 - Home page par sabse upar ek section hai: **"Aaj Padhaya Gaya Notes — Today's Material"**, aur uska alag page bhi hai: site ke link ke aakhir me `#/today`.
